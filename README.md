@@ -93,8 +93,32 @@ A proposta visual busca equilibrar referências vintage com uma interface organi
 
 Projeto acadêmico desenvolvido em colaboração por:
 
-- **Tiphane Pereira** — Desenvolvimento do frontend.
-- **João Vitor** — Desenvolvimento do backend.
+<table>
+  <tr>
+    <td>
+      <strong>Tiphane Pereira</strong><br>
+      Desenvolvimento Frontend<br><br>
+      <a href="https://github.com/TiphaneP">
+        <img src="https://img.shields.io/badge/GitHub-TiphaneP-24292e?style=flat-square&logo=github&logoColor=white">
+      </a>
+      <a href="https://www.linkedin.com/in/tiphanepereira/">
+        <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
+      </a>
+    </td>
+    <td>
+      <strong>João Vitor</strong><br>
+      Desenvolvimento Backend<br><br>
+      <a href="https://github.com/joaovitorbbs1">
+        <img src="https://img.shields.io/badge/GitHub-joaovitorbbs1-24292e?style=flat-square&logo=github&logoColor=white">
+      </a>
+      <a href="https://www.linkedin.com/in/joaovitorbbs/">
+        <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
+      </a>
+    </td>
+  </tr>
+</table>
+
+
 
 ---
 
