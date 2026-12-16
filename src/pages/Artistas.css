@@ -1,0 +1,623 @@
+
+/* ESTRUTURA DA PÁGINA */
+
+.artists-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background-color: #f3e8d5;
+}
+
+.artists-content {
+  flex: 1;
+  min-width: 0;
+  height: 100vh;
+  padding: 34px 40px;
+  color: #302016;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+
+/* BARRA DE ROLAGEM */
+
+.artists-content::-webkit-scrollbar {
+  width: 9px;
+}
+
+.artists-content::-webkit-scrollbar-track {
+  background: #eee0ca;
+}
+
+.artists-content::-webkit-scrollbar-thumb {
+  background: #b9a58b;
+  border-radius: 10px;
+}
+
+.artists-content::-webkit-scrollbar-thumb:hover {
+  background: #8b6b50;
+}
+
+
+/* CABEÇALHO */
+
+.artists-header {
+  margin-bottom: 25px;
+}
+
+.artists-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #a4471d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.artists-header h1 {
+  color: #382014;
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+}
+
+.artists-header p {
+  margin-top: 7px;
+  color: #725b48;
+  font-size: 13px;
+}
+
+
+/* CAMPO DE BUSCA */
+
+.artists-search-section {
+  margin-bottom: 25px;
+}
+
+.artists-search-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 52px;
+  padding: 0 16px;
+  border: 1px solid #d5c0a4;
+  border-radius: 10px;
+  background: #f8efdf;
+  color: #a4471d;
+}
+
+.artists-search-box input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #382014;
+  font-size: 13px;
+}
+
+.artists-search-box input::placeholder {
+  color: #9b8874;
+}
+
+.artists-clear-search {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: #725b48;
+  cursor: pointer;
+}
+
+
+/* PAINEL DE FILTROS */
+
+.artists-filter-panel {
+  margin-bottom: 34px;
+  padding: 20px;
+  border: 1px solid #dfcbb0;
+  border-radius: 12px;
+  background: #f8efdf;
+}
+
+.artists-filter-heading,
+.artists-filter-heading > div {
+  display: flex;
+  align-items: center;
+}
+
+.artists-filter-heading {
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.artists-filter-heading > div {
+  gap: 9px;
+  color: #a4471d;
+}
+
+.artists-filter-heading h2 {
+  color: #382014;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+}
+
+.artists-filter-heading > button {
+  border: 0;
+  background: transparent;
+  color: #8b3e1b;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+/* FILTROS POR GÊNERO */
+
+.artists-genre-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.artists-genre-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 39px;
+  padding: 0 14px;
+  border: 1px solid #d5c0a4;
+  border-radius: 8px;
+  background: #f3e8d5;
+  color: #582c16;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.artists-genre-button svg {
+  color: #a4471d;
+}
+
+.artists-genre-button:hover {
+  background: #eee0ca;
+}
+
+.artists-genre-button.selected {
+  border-color: #a4471d;
+  background: #a4471d;
+  color: #fff8ed;
+}
+
+.artists-genre-button.selected svg {
+  color: #fff8ed;
+}
+
+
+/* ORDENAÇÃO */
+
+.artists-sort-control {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: fit-content;
+  margin-top: 19px;
+  color: #725b48;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.artists-sort-control select {
+  min-width: 205px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #d5c0a4;
+  border-radius: 7px;
+  background: #f3e8d5;
+  color: #582c16;
+  font: inherit;
+  font-size: 12px;
+  outline-color: #a4471d;
+}
+
+
+/* CABEÇALHO DOS RESULTADOS */
+
+.artists-results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.artists-results-heading h2 {
+  color: #382014;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+}
+
+.artists-results-heading p {
+  margin-top: 5px;
+  color: #8b7967;
+  font-size: 12px;
+}
+
+
+/* GRADE DE ARTISTAS */
+
+.artists-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px 18px;
+}
+
+
+/* CARDS DOS ARTISTAS */
+
+.artist-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #dfcbb0;
+  border-radius: 11px;
+  background: #f8efdf;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.artist-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 16px #542a1615;
+}
+
+
+/* CAPAS E AVATARES DOS ARTISTAS */
+
+.artist-avatar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1.35 / 1;
+  overflow: hidden;
+  color: #f3e8d5;
+}
+
+.artist-avatar > span {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 700;
+  letter-spacing: -3px;
+  opacity: 0.92;
+  text-shadow: 0 3px 12px #21171355;
+}
+
+.artist-avatar-record {
+  position: absolute;
+  right: 13px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #f3e8d588;
+  border-radius: 50%;
+  background: #21171333;
+  color: #f3e8d5;
+}
+
+
+/* CORES DAS CAPAS DOS ARTISTAS */
+
+.artist-one {
+  background: radial-gradient(circle at 30% 20%, #a45d3d, #57291e 65%, #261713);
+}
+
+.artist-two {
+  background: radial-gradient(circle at 70% 20%, #d9b9a2, #987b85 60%, #493c48);
+}
+
+.artist-three {
+  background: radial-gradient(circle at 30% 25%, #89917b, #354738 60%, #1c291f);
+}
+
+.artist-four {
+  background: radial-gradient(circle at 70% 20%, #dca64a, #a4471d 58%, #42261b);
+}
+
+.artist-five {
+  background: radial-gradient(circle at 35% 20%, #d3b17c, #8a603d 58%, #3c281d);
+}
+
+.artist-six {
+  background: radial-gradient(circle at 65% 25%, #b5a98a, #5b665c 58%, #27352e);
+}
+
+.artist-seven {
+  background: radial-gradient(circle at 35% 25%, #b66a4d, #5f2e25 60%, #211713);
+}
+
+.artist-eight {
+  background: radial-gradient(circle at 65% 20%, #92948b, #454a43 58%, #191d1a);
+}
+
+.artist-nine {
+  background: radial-gradient(circle at 35% 20%, #c78d78, #7a3f36 58%, #301d1b);
+}
+
+.artist-ten {
+  background: radial-gradient(circle at 65% 20%, #dfc3a0, #a47a62 58%, #48332d);
+}
+
+.artist-eleven {
+  background: radial-gradient(circle at 35% 25%, #b5a078, #62553d 58%, #25251d);
+}
+
+.artist-twelve {
+  background: radial-gradient(circle at 65% 20%, #a5aa91, #4c5a4d 58%, #1e2923);
+}
+
+
+/* INFORMAÇÕES DOS ARTISTAS */
+
+.artist-card-info {
+  padding: 13px 14px 15px;
+}
+
+.artist-genre-tag {
+  display: inline-block;
+  margin-bottom: 7px;
+  color: #a4471d;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.artist-card-info h3 {
+  overflow: hidden;
+  color: #382014;
+  font-family: 'Playfair Display', serif;
+  font-size: 15px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.artist-card-info p {
+  margin-top: 5px;
+  color: #725b48;
+  font-size: 11px;
+}
+
+
+/* ESTADO VAZIO */
+
+.artists-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+  padding: 30px;
+  border: 1px dashed #d5c0a4;
+  border-radius: 12px;
+  color: #a4471d;
+  text-align: center;
+}
+
+.artists-empty-state h3 {
+  margin-top: 12px;
+  color: #382014;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+}
+
+.artists-empty-state p {
+  margin-top: 6px;
+  color: #725b48;
+  font-size: 12px;
+}
+
+.artists-empty-state button {
+  margin-top: 16px;
+  padding: 9px 13px;
+  border: 0;
+  border-radius: 7px;
+  background: #a4471d;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+
+/* RESPONSIVIDADE - TELAS MÉDIAS */
+
+@media (max-width: 1100px) {
+  .artists-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+
+/* RESPONSIVIDADE - TABLETS */
+
+@media (max-width: 850px) {
+  .artists-content {
+    padding: 28px 24px 38px;
+  }
+
+  .artists-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 14px;
+  }
+}
+
+
+/* RESPONSIVIDADE - CELULARES */
+
+@media (max-width: 600px) {
+  .artists-content {
+    padding: 76px 18px 30px;
+  }
+
+  .artists-header h1 {
+    font-size: 25px;
+  }
+
+  .artists-header p {
+    max-width: 310px;
+    line-height: 1.5;
+  }
+
+  .artists-filter-panel {
+    padding: 15px;
+  }
+
+  .artists-filter-heading h2 {
+    font-size: 16px;
+  }
+
+  .artists-genre-filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .artists-genre-button {
+    padding: 0 8px;
+  }
+
+  .artists-sort-control,
+  .artists-sort-control select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .artists-results-heading h2 {
+    font-size: 19px;
+  }
+
+  .artist-card-info {
+    padding: 10px;
+  }
+
+  .artist-card-info h3 {
+    font-size: 13px;
+  }
+
+  .artist-card-info p {
+    font-size: 10px;
+  }
+
+  .artist-avatar-record {
+    width: 30px;
+    height: 30px;
+    right: 8px;
+    bottom: 8px;
+  }
+}
+
+
+/* AJUSTES VISUAIS DOS CARDS */
+
+.artist-card {
+  border-radius: 14px;
+  box-shadow: 0 5px 16px rgba(56, 32, 20, .045);
+}
+
+.artist-card:hover {
+  border-color: #c9a783;
+  box-shadow: 0 13px 25px rgba(56, 32, 20, .12);
+}
+
+.artist-avatar {
+  aspect-ratio: 1.42 / 1;
+  isolation: isolate;
+}
+
+.artist-avatar:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, .15),
+    transparent 45%,
+    rgba(20, 15, 12, .2)
+  );
+  z-index: -1;
+}
+
+.artist-avatar > span {
+  font-size: clamp(54px, 5.5vw, 76px);
+  text-shadow: 0 5px 18px #21171355;
+}
+
+
+/* CAPAS GRÁFICAS DOS ARTISTAS */
+
+.artist-avatar-0 {
+  background: radial-gradient(circle at 28% 22%, #c58b65, #81472f 58%, #39251e);
+}
+
+.artist-avatar-1 {
+  background: radial-gradient(circle at 70% 18%, #b5a4a0, #796875 58%, #37313d);
+}
+
+.artist-avatar-2 {
+  background: radial-gradient(circle at 30% 20%, #a6ae8d, #596c54 58%, #26382d);
+}
+
+.artist-avatar-3 {
+  background: radial-gradient(circle at 70% 20%, #e0b86e, #a65d31 58%, #47291f);
+}
+
+.artist-avatar-4 {
+  background: radial-gradient(circle at 35% 20%, #d3b17c, #8a603d 58%, #3c281d);
+}
+
+.artist-avatar-5 {
+  background: radial-gradient(circle at 65% 25%, #b5b9a2, #5b6c60 58%, #27352e);
+}
+
+.artist-avatar-6 {
+  background: radial-gradient(circle at 35% 25%, #c47a62, #713d34 60%, #2c1c1a);
+}
+
+.artist-avatar-7 {
+  background: radial-gradient(circle at 65% 20%, #a4a79e, #50564e 58%, #1e2420);
+}
+
+
+/* AJUSTES DAS INFORMAÇÕES DOS CARDS */
+
+.artist-card-info {
+  padding: 15px 16px 17px;
+}
+
+.artist-genre-tag {
+  padding: 5px 8px;
+  border-radius: 5px;
+  background: #efe1cf;
+  letter-spacing: 1px;
+}
+
+.artist-card-info h3 {
+  font-size: 16px;
+  margin-top: 3px;
+}
+
+.artist-card-info p {
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+
+/* AJUSTE DO ESPAÇAMENTO DA GRADE */
+
+.artists-grid {
+  gap: 20px;
+}

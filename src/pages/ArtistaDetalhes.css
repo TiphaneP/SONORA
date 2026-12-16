@@ -1,0 +1,275 @@
+
+/* Estrutura principal */
+
+.artist-details-content {
+   flex: 1;
+  min-width: 0;
+  height: 100vh;
+  min-height: 0;
+  padding: 35px;
+
+  background-color: #f3e8d5;
+  color: #382014;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+/* Botão voltar */
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 30px;
+
+  color: #8b3e1b;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Perfil do artista */
+
+.artist-profile {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  padding: 30px;
+  background-color: #f8efdf;
+  border: 1px solid #d5c0a4;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.artist-profile-avatar {
+  width: 190px;
+  min-width: 190px;
+  aspect-ratio: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  font-family: 'Playfair Display', serif;
+  font-size: 65px;
+  color: #f3e8d5;
+}
+
+.artist-profile-info {
+  min-width: 0;
+}
+
+.artist-profile-info h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.artist-profile-info > p {
+  font-size: 14px;
+  color: #725b48;
+}
+
+/* Estatísticas do artista */
+
+.artist-profile-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.artist-profile-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.artist-profile-stats svg {
+  color: #a4471d;
+}
+
+.artist-profile-stats strong {
+  font-size: 14px;
+}
+
+.artist-profile-stats span {
+  font-size: 11px;
+  color: #725b48;
+}
+
+/* Biografia */
+
+.artist-biography {
+  padding: 25px;
+  background-color: #f8efdf;
+  border: 1px solid #d5c0a4;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.artist-biography h2,
+.artist-discography h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.artist-biography p,
+.artist-discography-heading p {
+  color: #725b48;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Discografia */
+
+.artist-discography {
+  margin-bottom: 30px;
+}
+
+.artist-discography-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.artist-discography-heading span {
+  color: #a4471d;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.artist-discography-empty {
+  padding: 45px 20px;
+  text-align: center;
+
+  background-color: #f8efdf;
+  border: 1px solid #d5c0a4;
+  border-radius: 12px;
+}
+
+.artist-discography-empty svg {
+  color: #a4471d;
+  margin-bottom: 12px;
+}
+
+.artist-discography-empty h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.artist-discography-empty p {
+  color: #725b48;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+  .artist-details-content {
+    padding: 20px;
+  }
+
+  .artist-profile {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .artist-profile-avatar {
+    width: 130px;
+    min-width: 130px;
+    font-size: 45px;
+  }
+
+  .artist-profile-info h1 {
+    font-size: 27px;
+  }
+
+  .artist-profile-stats {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .artist-details-content {
+    padding: 16px;
+  }
+
+  .artist-profile-info h1 {
+    font-size: 23px;
+  }
+
+  .artist-profile-stats {
+    gap: 14px;
+  }
+
+  .artist-discography-heading h2 {
+    font-size: 19px;
+  }
+}
+
+
+/* Detalhes alimentados pela API */
+.artist-profile-avatar {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #a4471d, #d18b58);
+  color: #fff4e3;
+  font-family: Georgia, serif;
+  font-size: 4rem;
+  min-width: 170px;
+  min-height: 170px;
+  box-shadow: 0 12px 30px rgba(56, 32, 20, .16);
+}
+.artist-albums-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+.artist-album-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid rgba(56, 32, 20, .12);
+  border-radius: 14px;
+  color: inherit;
+  text-decoration: none;
+  background: rgba(255, 250, 240, .55);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.artist-album-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(56, 32, 20, .10);
+}
+.artist-album-record {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  border-radius: 50%;
+  color: #d08a55;
+  background: radial-gradient(circle, #bd7042 0 9%, #25221f 10% 65%, #39332d 66% 68%, #191816 69%);
+}
+.artist-album-card h3 { margin: 0 0 5px; }
+.artist-album-card p { margin: 0; opacity: .72; }
+.album-artist-link a { color: inherit; text-decoration: none; }
+.album-artist-link a:hover { text-decoration: underline; }

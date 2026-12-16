@@ -1,0 +1,550 @@
+
+.album-details-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f3e8d5;
+}
+
+.album-details-content {
+  flex: 1;
+  height: 100vh;
+  min-width: 0;
+  padding: 40px 50px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.album-back-link {
+  display: inline-block;
+  margin-bottom: 30px;
+  color: #a4471d;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.album-back-link:hover {
+  color: #382014;
+}
+
+.album-profile {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 30px;
+  background-color: #f8efdf;
+  border: 1px solid #e8dbc7;
+  border-radius: 12px;
+}
+
+.album-profile-cover {
+  width: 220px;
+  height: 220px;
+  flex-shrink: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(56, 32, 20, 0.18);
+}
+
+.album-profile-cover > span {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  color: #a4471d;
+  font-size: 11px;
+  letter-spacing: 3px;
+  z-index: 2;
+}
+
+.album-profile-vinil {
+  width: 175px;
+  height: 175px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle,
+    #25231f 0px,
+    #25231f 2px,
+    #35312c 3px,
+    #25231f 4px
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(25px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.album-profile-vinil-center {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #b96d42;
+  border: 5px solid #25231f;
+}
+
+.album-profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.album-profile-label {
+  color: #a4471d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.album-profile-info h1 {
+  margin: 0;
+  color: #382014;
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+}
+
+.album-artist-link {
+  color: #806b59;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.album-artist-link:hover {
+  color: #a4471d;
+  text-decoration: underline;
+}
+
+.album-profile-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.album-profile-tags span {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background-color: #eee1ce;
+  color: #684c38;
+  font-size: 11px;
+}
+
+.album-editions-section,
+.album-tracks-section {
+  margin-top: 40px;
+}
+
+.album-section-heading {
+  margin-bottom: 20px;
+}
+
+.album-section-heading span {
+  color: #a4471d;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.album-section-heading h2 {
+  margin: 6px 0 0;
+  color: #382014;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+}
+
+.album-editions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.album-edition-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background-color: #f8efdf;
+  border: 1px solid #e8dbc7;
+  border-radius: 10px;
+}
+
+.album-edition-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background-color: #eee1ce;
+  color: #a4471d;
+  font-size: 27px;
+}
+
+.album-edition-card h3 {
+  margin: 0 0 5px;
+  color: #382014;
+  font-size: 15px;
+}
+
+.album-edition-card p {
+  margin: 0;
+  color: #806b59;
+  font-size: 11px;
+}
+
+.album-tracks-empty {
+  padding: 45px 20px;
+  text-align: center;
+  background-color: #f8efdf;
+  border: 1px solid #e8dbc7;
+  border-radius: 10px;
+}
+
+.album-tracks-empty > span {
+  color: #a4471d;
+  font-size: 35px;
+}
+
+.album-tracks-empty h3 {
+  margin: 12px 0 8px;
+  color: #382014;
+  font-family: "Playfair Display", serif;
+}
+
+.album-tracks-empty p {
+  max-width: 430px;
+  margin: 0 auto;
+  color: #806b59;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Cores das capas */
+
+.capa-terracota { background: #a65332; }
+.capa-azul { background: #526b82; }
+.capa-rosa { background: #b77d80; }
+.capa-preta { background: #373737; }
+.capa-verde { background: #52664c; }
+.capa-azul-escuro { background: #283d54; }
+.capa-roxa { background: #66516f; }
+.capa-cinza { background: #686868; }
+.capa-amarela { background: #c49b43; }
+.capa-marrom { background: #78523c; }
+.capa-laranja { background: #bd7040; }
+.capa-vermelha { background: #963f38; }
+
+@media (max-width: 768px) {
+  .album-details-content {
+    padding: 25px 20px;
+  }
+
+  .album-profile {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .album-profile-cover {
+    width: 180px;
+    height: 180px;
+  }
+
+  .album-profile-vinil {
+    width: 145px;
+    height: 145px;
+  }
+
+  .album-profile-info h1 {
+    font-size: 28px;
+  }
+
+  .album-editions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.album-profile-cover-image { 
+  position: absolute; 
+  inset: 0; 
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+  border-radius: inherit; 
+}
+
+
+/* Cadastro de edições e faixas */
+.album-heading-with-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.album-add-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 14px;
+  border: 1px solid #a4471d;
+  border-radius: 7px;
+  background: #a4471d;
+  color: #fff8ed;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.album-add-button:hover { background: #873a18; }
+
+.album-editor-form {
+  padding: 22px;
+  margin-bottom: 20px;
+  border: 1px solid #e3d4bd;
+  border-radius: 10px;
+  background: #f8efdf;
+}
+
+.album-editor-form h3,
+.album-track-form h4 {
+  margin: 0 0 16px;
+  color: #382014;
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+}
+
+.album-editor-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.album-editor-grid label,
+.album-track-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #582c16;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.album-editor-wide { grid-column: 1 / -1; }
+
+.album-editor-grid input,
+.album-editor-grid select,
+.album-track-form input,
+.album-track-form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #dfceb5;
+  border-radius: 7px;
+  outline: none;
+  background: #fffaf1;
+  color: #382014;
+  font: inherit;
+  font-size: 12px;
+}
+
+.album-editor-grid input:focus,
+.album-editor-grid select:focus,
+.album-track-form input:focus,
+.album-track-form select:focus {
+  border-color: #a4471d;
+}
+
+.album-editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.album-editor-cancel {
+  padding: 10px 14px;
+  border: 1px solid #d8c5a9;
+  border-radius: 7px;
+  background: transparent;
+  color: #806b59;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.album-edition-card-expanded {
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.album-edition-info { flex: 1; min-width: 180px; }
+
+.album-edition-info small {
+  display: block;
+  margin-top: 6px;
+  color: #806b59;
+  font-size: 10px;
+}
+
+.album-track-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 0;
+  margin-top: 8px;
+  border: 0;
+  background: transparent;
+  color: #a4471d;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.album-edition-tracks {
+  flex-basis: 100%;
+  padding-top: 16px;
+  margin-top: 8px;
+  border-top: 1px solid #e3d4bd;
+}
+
+.album-edition-tracks ol {
+  padding-left: 24px;
+  margin: 0 0 18px;
+  color: #582c16;
+}
+
+.album-edition-tracks li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee0ca;
+  font-size: 11px;
+}
+
+.album-edition-tracks li small {
+  flex-shrink: 0;
+  color: #806b59;
+}
+
+.album-no-tracks {
+  margin: 0 0 16px;
+  color: #806b59;
+  font-size: 11px;
+}
+
+.album-track-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 8px;
+  background: #eee0ca;
+}
+
+.album-track-form h4 { margin-bottom: 0; font-size: 16px; }
+
+.album-track-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.album-track-form .album-add-button { align-self: flex-start; }
+
+.album-editor-error,
+.album-editor-success {
+  margin-top: 14px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.album-editor-error { color: #a12e20; }
+.album-editor-success { color: #35633d; }
+
+@media (max-width: 600px) {
+  .album-heading-with-action { align-items: flex-start; flex-direction: column; }
+  .album-editor-grid { grid-template-columns: 1fr; }
+  .album-editor-wide { grid-column: auto; }
+  .album-editor-actions { flex-direction: column-reverse; }
+  .album-editor-actions button { width: 100%; }
+  .album-track-form-row { grid-template-columns: 1fr; }
+}
+
+
+/* Ação de adicionar o álbum ao acervo pessoal */
+.album-add-to-collection{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:22px;
+  padding:20px 24px;
+  margin:24px 0 38px;
+  border:1px solid #e8dbc7;
+  border-radius:12px;
+  background:#f8efdf;
+}
+.album-add-to-collection-copy{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  color:#a4471d
+}
+.album-add-to-collection-copy h2{
+  margin:0 0 5px;
+  color:#382014;
+  font:700 19px 'Playfair Display',serif
+}
+.album-add-to-collection-copy p{
+  margin:0;
+  color:#806b59;
+  font-size:12px
+}
+.album-add-to-collection-actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-width:min(470px,55%)
+}
+.album-add-to-collection-actions select{
+  flex:1;
+  min-width:0;
+  padding:11px 13px;
+  border:1px solid #e0cfb5;
+  border-radius:8px;
+  background:#fffaf1;
+  color:#503724;
+  font:13px inherit
+}
+.album-add-to-collection-actions .album-add-button{white-space:nowrap}
+.album-add-to-collection-actions .album-add-button:disabled{opacity:.5;cursor:not-allowed}
+.album-create-collection-link{
+  padding:11px 15px;
+  border:1px solid #a4471d;
+  border-radius:8px;
+  color:#a4471d;
+  font-size:12px;
+  font-weight:600;
+  text-decoration:none;
+  white-space:nowrap
+}
+.album-create-collection-link:hover{background:#f1dfd1}
+@media(max-width:700px){
+ .album-add-to-collection{
+    align-items:stretch;
+    flex-direction:column;
+    padding:17px
+  }
+ .album-add-to-collection-actions{
+    min-width:0;
+    flex-direction:column;
+    align-items:stretch
+  }
+ .album-add-to-collection-actions select,.album-add-to-collection-actions button{width:100%}
+ .album-create-collection-link{text-align:center}
+}

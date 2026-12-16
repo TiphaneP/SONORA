@@ -1,0 +1,202 @@
+
+.login-container {
+  display: flex;
+  min-height: 100vh;
+  padding: 12px;
+  gap: 0;
+  background-color: #f3e8d5;
+}
+
+/* Imagem lateral */
+
+.login-image {
+  width: 50%;
+  min-height: calc(100vh - 24px);
+
+  background-image: url('./assets/vinil2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 12px 0 0 12px;
+}
+
+
+/* Área de login */
+
+.login-content {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  border: 1px solid #b9a58b;
+  border-radius: 0 12px 12px 0;
+}
+
+.login-box {
+  width: 82%;
+  max-width: 390px;
+}
+
+/* Logo */
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 36px;
+  color: #582c16;
+}
+
+.logo h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+/* Título */
+
+.login-box h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #21170f;
+}
+
+/* Formulário */
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-box form > input {
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  border: 1px solid #b9a58b;
+  border-radius: 8px;
+  background-color: transparent;
+  outline: none;
+}
+
+.login-box form > input:focus {
+  border-color: #9c461c;
+}
+
+/* Opções */
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  width: 100%;
+}
+
+.login-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.login-options a,
+.register-text a {
+  color: #783716;
+  font-weight: 600;
+}
+
+/* Botão */
+
+.login-box button {
+  height: 42px;
+  background-color: #a4471d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background-color: #813515;
+}
+
+/* Cadastro */
+
+.register-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 12px;
+}
+
+/* Responsividade */
+
+@media (max-width: 700px) {
+  .login-image {
+    display: none;
+  }
+
+  .login-content {
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  .login-box {
+    width: 90%;
+  }
+}
+
+.sonora-logo {
+  width: 90px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: -12px;
+}
+
+.artist-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.login-error {
+  margin: 10px 0;
+  padding: 11px 13px;
+  border: 1px solid #e6b9ae;
+  border-radius: 8px;
+  background: #f8e5df;
+  color: #8d321b;
+  font-size: 0.9rem;
+}
+
+.login-box form > label {
+  display: block;
+  margin: 12px 0 6px;
+  color: #5f4a39;
+  font-size: 0.92rem;
+}
+
+.login-box form button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.login-register-note {
+  margin-top: 18px;
+  color: #806d5a;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+

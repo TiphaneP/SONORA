@@ -1,0 +1,287 @@
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 270px;
+  height: 100vh;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+
+  background-color: #263a27;
+  color: #f3e8d5;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 20px 12px;
+}
+
+/* LOGO */
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 0 8px;
+  margin-bottom: 40px;
+
+  color: #f3e8d5;
+}
+
+.sidebar-logo-image {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.sidebar-logo h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  letter-spacing: 1px;
+}
+
+.sidebar-logo span {
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+
+/* MENU */
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 11px 12px;
+
+  color: #f3e8d5;
+  text-decoration: none;
+
+  font-size: 13px;
+  border-radius: 7px;
+
+  transition: background-color 0.2s ease;
+}
+
+.menu-item:hover {
+  background-color: #ffffff18;
+}
+
+.menu-item.active {
+  background-color: #a4471d;
+  color: #ffffff;
+}
+
+
+/* RODAPÉ */
+
+.sidebar-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  margin-top: auto;
+}
+
+/* BOTÃO MOBILE */
+
+.sidebar-mobile-toggle {
+  display: none;
+}
+
+/* FUNDO ESCURECIDO */
+
+.sidebar-overlay {
+  display: none;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+  .sidebar-mobile-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: fixed;
+    top: 15px;
+    left: 15px;
+
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #263a27;
+    color: #f3e8d5;
+
+    cursor: pointer;
+    z-index: 1102;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: min(270px, 82vw);
+    height: 100vh;
+    height: 100dvh;
+
+    z-index: 1101;
+
+    background-color: #263a27;
+
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+
+    overflow-y: auto;
+  }
+
+  .sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-overlay {
+    display: block;
+
+    position: fixed;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.45);
+
+    z-index: 1100;
+  }
+}
+
+
+/* O botão de sair mantém o mesmo padrão visual dos links do menu. */
+.sidebar-logout {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+
+
+/* Barra inferior mobile do SONORA...sidebar mobile. */
+.user-mobile-nav,
+.user-mobile-more,
+.user-mobile-more-backdrop {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .user-mobile-nav {
+    position: fixed;
+    z-index: 1200;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 8px 5px calc(8px + env(safe-area-inset-bottom));
+    background: #263a27;
+    border-top: 1px solid #ffffff20;
+    box-shadow: 0 -5px 20px #24180d18;
+  }
+
+  .user-mobile-nav a,
+  .user-mobile-nav button {
+    min-width: 0;
+    min-height: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #f3e8d5;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .user-mobile-nav a span,
+  .user-mobile-nav button span {
+    font-size: 10px;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .user-mobile-nav a.active,
+  .user-mobile-nav button.mais-ativo {
+    color: #f0b27f;
+    background: #ffffff12;
+  }
+
+  .user-mobile-more-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 1198;
+    border: 0;
+    background: #160f0b55;
+  }
+
+  .user-mobile-more {
+    position: fixed;
+    z-index: 1199;
+    right: 12px;
+    bottom: calc(76px + env(safe-area-inset-bottom));
+    display: grid;
+    min-width: 190px;
+    gap: 4px;
+    padding: 8px;
+    border: 1px solid #ffffff20;
+    border-radius: 12px;
+    background: #263a27;
+    box-shadow: 0 8px 28px #24180d25;
+  }
+
+  .user-mobile-more a,
+  .user-mobile-more button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 11px;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    color: #f3e8d5;
+    text-decoration: none;
+    text-align: left;
+    font: 13px Arial, sans-serif;
+  }
+
+  .user-mobile-more a.active {
+    background: #ffffff12;
+    color: #f0b27f;
+  }
+}
