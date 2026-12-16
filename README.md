@@ -1,21 +1,101 @@
-# React + Vite
+# SONORA
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+O **SONORA** é uma aplicação web inspirada no Discogs desenvolvida para organizar e explorar informações sobre o universo musical. A plataforma permite consultar artistas, álbuns, edições e faixas, reunindo essas informações em um catálogo digital.
 
-Currently, two official plugins are available:
+O projeto foi desenvolvido com foco na organização de acervos musicais e na experiência de navegação do usuário.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funcionalidades
 
-## React Compiler
+### Catálogo de álbuns
+- Listagem de álbuns cadastrados.
+- Busca por título ou artista.
+- Filtros por gênero e formato.
+- Ordenação alfabética e por data.
+- Visualização dos detalhes de cada álbum.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Artistas
+- Listagem e consulta de artistas.
+- Visualização de informações e biografia.
+- Exibição da discografia relacionada a cada artista.
 
-## Expanding the Oxlint configuration
+### Administração do catálogo
+- Cadastro de álbuns e artistas.
+- Gerenciamento de edições e faixas.
+- Consulta dos registros cadastrados.
+- Operações de gerenciamento e remoção de duplicidades.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tecnologias utilizadas
 
+**Frontend**
+- React
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- Lucide React
 
-## Correção das páginas de detalhes
+**Backend**
+- Java
+- Spring Boot
+- API REST
 
-As páginas `ArtistaDetalhes.jsx` e `AlbumDetalhe.jsx` consultam agora a API do backend para localizar artistas, álbuns, edições e faixas. Os dados demonstrativos de `src/data/artistas.js` e `src/data/albuns.js` não são mais usados nessas páginas de detalhes. Para visualizar os detalhes, mantenha o backend Java e o PostgreSQL em execução.
+**Banco de dados**
+- PostgreSQL
+
+## Organização dos repositórios
+
+O projeto está dividido em duas partes:
+
+| Parte | Responsável | Repositório |
+|---|---|---|
+| Frontend | Tiphane Pereira | Este repositório |
+| Backend | João Vitor | [GitHub — joaovitorbbs1](https://github.com/joaovitorbbs1) |
+
+O código do backend está disponível no perfil do colaborador João Vitor.
+
+## Como executar o frontend
+
+Clone o repositório:
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd NOME_DA_PASTA
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Inicie a aplicação:
+
+```bash
+npm run dev
+```
+
+O frontend será executado localmente pelo servidor de desenvolvimento do Vite.
+
+Para utilizar as funcionalidades que dependem da API, é necessário que o backend esteja configurado e em execução.
+
+## Identidade visual
+
+A interface do SONORA utiliza referências visuais relacionadas à música e à estética dos catálogos físicos, com elementos inspirados em discos de vinil e acervos musicais.
+
+A proposta visual busca equilibrar referências vintage com uma interface organizada e funcional.
+
+## Desenvolvimento
+
+Projeto acadêmico desenvolvido em colaboração por:
+
+- **Tiphane Pereira** — Desenvolvimento do frontend.
+- **João Vitor** — Desenvolvimento do backend.
+
+---
+
+**SONORA — Catálogo Musical**
